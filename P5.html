@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <hr><br>
+
+    <form method="post" action="submit.html" align="center">
+        <div>
+            <label for="Full Name">Full Name :</label>
+            <input type="text" name="Full Name" placeholder="Enter your Full name"required>
+        
+        </div>
+        <br>
+        <div>
+            <label for ="Email">E-mail :</label>
+            <input type="text" name="Email"placeholder="Enter Your Email Address"
+        </div>
+        </br>
+        <div> 
+            <br>
+            <label for="password">password :</label>
+            <input type="password" name="password" placeholder="Enter password"
+        </br>
+        </div>
+        <div>
+            <label for="Gender">Gender :</label>
+            <input type="Radio" name="Gender" value="Male" required>Male
+            <input type="Radio" name="Gender" value="Female" required>Female
+            <input type="Radio" name="Gender" value="Other" required>Other
+        </div>
+        <br>
+        <div>
+            <label for="Course">Course :</label>
+            <select name="Course" id="course" required>
+                <option value="Course">Select Course</option>
+                <option value="BTech">BTech</option>
+                <option value="MTech">MTech</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="Contact No">Contact No :</label>
+            <input type="tel" name="Contact No" placeholder="Enter phone No"
+        </div>
+        <br>
+        <div>
+            <label for="Address">Address :</label>
+            <br>
+            <textarea name="Address" rows="4" cols="40" placeholder="Enter Your Address"></textarea>
+        </div>
+        <br>
+        <!-- <div>
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </div> -->
+        <div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+
+        </div>
+    </form>
+    
+</body>
+</html>
